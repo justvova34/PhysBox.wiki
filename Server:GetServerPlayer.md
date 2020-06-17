@@ -1,0 +1,1 @@
+Returns a NetworkPlayer by it's connection id
