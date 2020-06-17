@@ -22,11 +22,19 @@
 
 > Called only on the Server
 
+[OnShutdown](https://github.com/justvova34/PhysBox/wiki/ServerFunctions.OnShutDown)
+
 ***
 
 ### Client Functions
 
 > Called only on the Client
+
+[OnShutdown](https://github.com/justvova34/PhysBox/wiki/ClientFunctions.OnShutDown)
+[OnPlayerLoaded](https://github.com/justvova34/PhysBox/wiki/ClientFunctions.OnPlayerLoaded)
+[OnPlayerTeleported](https://github.com/justvova34/PhysBox/wiki/ClientFunctions.OnPlayerTeleported)
+[OnNewPlayerInitialized](https://github.com/justvova34/PhysBox/wiki/ClientFunctions.OnNewPlayerInitialized)
+[OnNewPlayerRemoved](https://github.com/justvova34/PhysBox/wiki/ClientFunctions.OnNewPlayerRemoved)
 
 ***
 
@@ -47,10 +55,14 @@
 ***
 ### Server Class
 
+> Can only be accessed by the Server
+
 [GetServerPlayer](https://github.com/justvova34/PhysBox/wiki/Server:GetServerPlayer)
 
 ***
 ### Client Class
+
+> Can only be accessed by the Client
 
 [GetClientPlayer](https://github.com/justvova34/PhysBox/wiki/Server:GetClientPlayer)
 
@@ -58,5 +70,6 @@
 
 ### Resources Class
 
+> Contains all Addon Resources
 
 ***
