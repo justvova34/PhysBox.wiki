@@ -5,7 +5,7 @@
 ***
 **Server Class**
 
-[NetworkPlayer GetServerPlayer()](https://github.com/justvova34/PhysBox/wiki)
+[GetServerPlayer](https://github.com/justvova34/PhysBox/wiki/Server:GetServerPlayer)
 
 ***
 **Client Class**
