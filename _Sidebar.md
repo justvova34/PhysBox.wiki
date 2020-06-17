@@ -4,7 +4,7 @@
 
 ### General Functions
 
-_Called both on Client and the Server_
+> Called both on Client and the Server
 
 [Awake](https://github.com/justvova34/PhysBox/wiki/Awake)
 
@@ -20,19 +20,21 @@ _Called both on Client and the Server_
 
 ### Server Functions
 
-_Called only on the Server_
+> Called only on the Server
 
 ***
 
 ### Client Functions
 
-_Called only on the Client_
+> Called only on the Client
 
 ***
 
 # Classes
 
 ### General Class
+
+> Can be accessed by both Server and the Client
 
 [Print](https://github.com/justvova34/PhysBox/wiki/General:Print)
 
