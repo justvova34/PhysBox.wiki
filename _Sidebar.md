@@ -6,8 +6,6 @@
 
 > Called both on Client and the Server
 
-[Awake](https://github.com/justvova34/PhysBox/wiki/Awake)
-
 [Start](https://github.com/justvova34/PhysBox/wiki/Start)
 
 [Update](https://github.com/justvova34/PhysBox/wiki/Update)
