@@ -31,9 +31,13 @@
 > Called only on the Client
 
 [OnShutdown](https://github.com/justvova34/PhysBox/wiki/ClientFunctions.OnShutDown)
+
 [OnPlayerLoaded](https://github.com/justvova34/PhysBox/wiki/ClientFunctions.OnPlayerLoaded)
+
 [OnPlayerTeleported](https://github.com/justvova34/PhysBox/wiki/ClientFunctions.OnPlayerTeleported)
+
 [OnNewPlayerInitialized](https://github.com/justvova34/PhysBox/wiki/ClientFunctions.OnNewPlayerInitialized)
+
 [OnNewPlayerRemoved](https://github.com/justvova34/PhysBox/wiki/ClientFunctions.OnNewPlayerRemoved)
 
 ***
