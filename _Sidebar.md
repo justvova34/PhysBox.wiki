@@ -1,6 +1,38 @@
 **[Home](https://github.com/justvova34/PhysBox/wiki)**
 ***
-**General Class**
+# Functions
+
+### General Functions
+
+_Called both on Client and the Server_
+
+[Awake](https://github.com/justvova34/PhysBox/wiki/Awake)
+
+[Start](https://github.com/justvova34/PhysBox/wiki/Start)
+
+[Update](https://github.com/justvova34/PhysBox/wiki/Update)
+
+[FixedUpdate](https://github.com/justvova34/PhysBox/wiki/FixedUpdate)
+
+[LateUpdate](https://github.com/justvova34/PhysBox/wiki/FixedUpdate)
+
+***
+
+### Server Functions
+
+_Called only on the Server_
+
+***
+
+### Client Functions
+
+_Called only on the Client_
+
+***
+
+# Classes
+
+### General Class
 
 [Print](https://github.com/justvova34/PhysBox/wiki/General:Print)
 
@@ -11,13 +43,18 @@
 [ChatMessage](https://github.com/justvova34/PhysBox/wiki/General:ChatMessage)
 
 ***
-**Server Class**
+### Server Class
 
 [GetServerPlayer](https://github.com/justvova34/PhysBox/wiki/Server:GetServerPlayer)
 
 ***
-**Client Class**
+### Client Class
 
-[GetServerPlayer](https://github.com/justvova34/PhysBox/wiki/Server:GetClientPlayer)
+[GetClientPlayer](https://github.com/justvova34/PhysBox/wiki/Server:GetClientPlayer)
+
+***
+
+### Resources Class
+
 
 ***
