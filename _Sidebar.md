@@ -16,21 +16,20 @@
 
 [LateUpdate](https://github.com/justvova34/PhysBox/wiki/FixedUpdate)
 
+[OnShutdown](https://github.com/justvova34/PhysBox/wiki/OnShutDown)
+
 ***
 
 ### Server Functions
 
 > Called only on the Server
 
-[OnShutdown](https://github.com/justvova34/PhysBox/wiki/ServerFunctions.OnShutDown)
 
 ***
 
 ### Client Functions
 
 > Called only on the Client
-
-[OnShutdown](https://github.com/justvova34/PhysBox/wiki/ClientFunctions.OnShutDown)
 
 [OnPlayerLoaded](https://github.com/justvova34/PhysBox/wiki/ClientFunctions.OnPlayerLoaded)
 
