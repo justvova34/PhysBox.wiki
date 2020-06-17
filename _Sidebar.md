@@ -1,3 +1,11 @@
 **[Home](https://github.com/justvova34/PhysBox/wiki)**
+***
+**Server Class**
 
-**Classes**
+***
+**Client Class**
+
+***
+**General Class**
+
+***
