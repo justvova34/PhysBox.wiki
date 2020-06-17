@@ -1,3 +1,5 @@
+# General:Print
+
 `General:Print(string/int message)`
 
 ## Description
