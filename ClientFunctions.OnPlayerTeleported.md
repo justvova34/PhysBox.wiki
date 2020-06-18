@@ -3,7 +3,7 @@
 `Client:OnPlayerTeleported(Vector3 from,Vector3 to)`
 
 ## Description
-Calls when local Player gets Teleported
+Called when local Player gets Teleported
 
 ## Variables
 1. `Vector3 from` Player's old position
