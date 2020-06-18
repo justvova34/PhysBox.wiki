@@ -39,15 +39,19 @@
 
 # Classes
 
-[NetworkPlayer Class](https://github.com/justvova34/PhysBox/wiki/NetworkPlayer)
+### Base classes
 
-[Math Class](https://github.com/justvova34/PhysBox/wiki/Math)
+[NetworkPlayer](https://github.com/justvova34/PhysBox/wiki/NetworkPlayer)
 
-[Vector3 Class](https://github.com/justvova34/PhysBox/wiki/Vector3)
+[Math](https://github.com/justvova34/PhysBox/wiki/Math)
 
-[Color Class](https://github.com/justvova34/PhysBox/wiki/Color)
+[Vector3](https://github.com/justvova34/PhysBox/wiki/Vector3)
 
-### General Class
+[Color](https://github.com/justvova34/PhysBox/wiki/Color)
+
+[Material](https://github.com/justvova34/PhysBox/wiki/Material)
+
+### General Class Functions
 
 > Can be accessed by any script
 
@@ -60,14 +64,14 @@
 [ChatMessage](https://github.com/justvova34/PhysBox/wiki/General:ChatMessage)
 
 ***
-### Server Class
+### Server Class Functions
 
 > Can only be accessed by the Server
 
 [GetServerPlayer](https://github.com/justvova34/PhysBox/wiki/Server:GetServerPlayer)
 
 ***
-### Client Class
+### Client Class Functions
 
 > Can only be accessed by the Client
 
@@ -75,7 +79,7 @@
 
 ***
 
-### Resources Class
+### Resources Class Functions
 
 > Contains all Addon Resources
 
@@ -86,8 +90,6 @@
 [GetMaterial](https://github.com/justvova34/PhysBox/wiki/Resources:GetMaterial)
 
 [RemoveMaterial](https://github.com/justvova34/PhysBox/wiki/Resources:RemoveMaterial)
-
-[Material Class](https://github.com/justvova34/PhysBox/wiki/Material)
 
 ***
 
