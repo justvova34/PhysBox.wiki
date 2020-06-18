@@ -13,4 +13,6 @@ Put your Addon icon to Root folder and name it icon.png
 ### Scripts
 Client/Server scripts must be put into client/server folder in the Addon folder Root. If script is not in the Client/Server folder it will have access only to the General class.
 ### Other Resources
-All your Addon Textures, Sounds and other files can be put wherever you like(Inside your addon folder) it can be accessed by it's path 
+All your Addon Textures, Sounds and other files can be put wherever you like (Inside your addon folder) it can be accessed by it's path relative to Addon Root folder
+### Example
+![](https://imgur.com/2yJ7Mbc)
