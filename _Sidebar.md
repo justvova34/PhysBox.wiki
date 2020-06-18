@@ -4,7 +4,7 @@
 
 ### General Functions
 
-> Called both on Client and the Server
+> Called on every script
 
 [Start](https://github.com/justvova34/PhysBox/wiki/Start)
 
@@ -39,9 +39,17 @@
 
 # Classes
 
+[NetworkPlayer Class](https://github.com/justvova34/PhysBox/wiki/NetworkPlayer)
+
+[Math Class](https://github.com/justvova34/PhysBox/wiki/Math)
+
+[Vector3 Class](https://github.com/justvova34/PhysBox/wiki/Vector3)
+
+[Color Class](https://github.com/justvova34/PhysBox/wiki/Color)
+
 ### General Class
 
-> Can be accessed by both Server and the Client
+> Can be accessed by any script
 
 [Print](https://github.com/justvova34/PhysBox/wiki/General:Print)
 
@@ -50,14 +58,6 @@
 [PrintError](https://github.com/justvova34/PhysBox/wiki/General:PrintError)
 
 [ChatMessage](https://github.com/justvova34/PhysBox/wiki/General:ChatMessage)
-
-[NetworkPlayer Class](https://github.com/justvova34/PhysBox/wiki/NetworkPlayer)
-
-[Math Class](https://github.com/justvova34/PhysBox/wiki/Math)
-
-[Vector3 Class](https://github.com/justvova34/PhysBox/wiki/Vector3)
-
-[Color Class](https://github.com/justvova34/PhysBox/wiki/Color)
 
 ***
 ### Server Class
