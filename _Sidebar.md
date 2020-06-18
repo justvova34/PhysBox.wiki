@@ -77,6 +77,16 @@
 
 > Contains all Addon Resources
 
+[GetTexture](https://github.com/justvova34/PhysBox/wiki/Resources:GetTexture)
+
+[CreateMaterial](https://github.com/justvova34/PhysBox/wiki/Resources:CreateMaterial)
+
+[GetMaterial](https://github.com/justvova34/PhysBox/wiki/Resources:GetMaterial)
+
+[RemoveMaterial](https://github.com/justvova34/PhysBox/wiki/Resources:RemoveMaterial)
+
+[Material Class](https://github.com/justvova34/PhysBox/wiki/Material)
+
 ***
 
 ### **[Meta Class](https://github.com/justvova34/PhysBox/wiki/Meta)**
