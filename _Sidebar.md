@@ -57,6 +57,8 @@
 
 [Vector3 Class](https://github.com/justvova34/PhysBox/wiki/Vector3)
 
+[Color Class](https://github.com/justvova34/PhysBox/wiki/Color)
+
 ***
 ### Server Class
 
