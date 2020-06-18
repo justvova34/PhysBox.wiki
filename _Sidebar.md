@@ -53,6 +53,8 @@
 
 [NetworkPlayer Class](https://github.com/justvova34/PhysBox/wiki/NetworkPlayer)
 
+[Math Class](https://github.com/justvova34/PhysBox/wiki/Math)
+
 ***
 ### Server Class
 
