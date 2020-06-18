@@ -7,7 +7,7 @@ Scripts are written in [Lua](https://www.lua.org/home.html) programming language
 ## How to create an addon?
 
 ### Meta File
-Addon Root folder must contain [meta.txt](https://github.com/justvova34/PhysBox/wiki/MetaFile) to be registered in the game
+Addon Root folder must contain valid [meta.txt](https://github.com/justvova34/PhysBox/wiki/MetaFile) to be registered in the game
 ### Addon Icon
 Put your Addon icon to Root folder and name it icon.png
 ### Scripts
