@@ -5,5 +5,5 @@
 ## Description
 Prints yellow warning message in the console
 
-## Variables
+## Arguments
 1. `string message` Warning message that will be displayed in the console.
