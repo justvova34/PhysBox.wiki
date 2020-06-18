@@ -78,3 +78,9 @@
 > Contains all Addon Resources
 
 ***
+
+### **[Meta Class](https://github.com/justvova34/PhysBox/wiki/Meta)**
+
+> Contains Addon info
+
+***
