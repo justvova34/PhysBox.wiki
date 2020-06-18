@@ -3,4 +3,4 @@
 `function FixedUpdate()`
 
 ## Description
-Called every time Physics get calculated
+Called every time Physics gets calculated
