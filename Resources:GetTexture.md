@@ -5,5 +5,8 @@
 ## Description
 Returns .png or .jpg texture located in addon folder
 
-## Variables
+## Arguments
 1. `string path` Texture path inside addon folder e.g. (textures/bricks.png)
+
+## Returns
+Texture
