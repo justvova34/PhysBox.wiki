@@ -55,6 +55,8 @@
 
 [Math Class](https://github.com/justvova34/PhysBox/wiki/Math)
 
+[Vector3 Class](https://github.com/justvova34/PhysBox/wiki/Vector3)
+
 ***
 ### Server Class
 
