@@ -12,6 +12,8 @@ Creates material that can be accessed by [Resources:GetMaterial](https://github.
 
 `Texture texture` Material Texture
 
+`Color color` Material [Color](https://github.com/justvova34/PhysBox/wiki/Color)
+
 `Texture normalMap` Material Normal Map
 
 `Texture occlusionMap` Material Occlusion Map
