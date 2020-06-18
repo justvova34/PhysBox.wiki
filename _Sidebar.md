@@ -51,6 +51,8 @@
 
 [ChatMessage](https://github.com/justvova34/PhysBox/wiki/General:ChatMessage)
 
+[NetworkPlayer Class](https://github.com/justvova34/PhysBox/wiki/NetworkPlayer)
+
 ***
 ### Server Class
 
