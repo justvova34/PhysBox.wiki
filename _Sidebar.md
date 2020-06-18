@@ -71,7 +71,7 @@
 
 > Can only be accessed by the Client
 
-[GetClientPlayer](https://github.com/justvova34/PhysBox/wiki/Server:GetClientPlayer)
+[GetClientPlayer](https://github.com/justvova34/PhysBox/wiki/Client:GetClientPlayer)
 
 ***
 
