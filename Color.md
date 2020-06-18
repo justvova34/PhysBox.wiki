@@ -11,6 +11,7 @@ Just a color...
 
 `float b` Color's Blue Value 0.0 - 1.0
 
+`float a` Color's Alpha Value 0.0 - 1.0
 
 ***
 
