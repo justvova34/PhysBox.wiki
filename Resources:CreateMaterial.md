@@ -5,17 +5,18 @@
 ## Description
 Creates material that can be accessed by [Resources:GetMaterial](https://github.com/justvova34/PhysBox/wiki/Resources:GetMaterial) later
 
-## Variables
-`string name` Material Name
+## Arguments
 
-`int materialType` 1 - [Structure Material](https://github.com/justvova34/PhysBox/wiki/StructureMaterial), 0 - Default Material
+1. `string name` Material Name
 
-`Texture texture` Material Texture
+2. `int materialType` 1 - [Structure Material](https://github.com/justvova34/PhysBox/wiki/StructureMaterial), 0 - Default Material
 
-`Color color` Material [Color](https://github.com/justvova34/PhysBox/wiki/Color)
+3. `Texture texture` Material Texture
 
-`Texture normalMap` Material Normal Map
+4. `Color color` Material [Color](https://github.com/justvova34/PhysBox/wiki/Color)
 
-`Texture occlusionMap` Material Occlusion Map
+5. `Texture normalMap` Material Normal Map
 
-`Texture roughnessMap` Material Roughness Map
+6. `Texture occlusionMap` Material Occlusion Map
+
+7. `Texture roughnessMap` Material Roughness Map
