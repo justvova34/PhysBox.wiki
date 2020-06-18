@@ -15,4 +15,6 @@ Client/Server scripts must be put into client/server folder in the Addon folder 
 ### Other Resources
 All your Addon Textures, Sounds and other files can be put wherever you like (Inside your addon folder) it can be accessed by it's path relative to Addon Root folder
 ### Example
-![](https://imgur.com/2yJ7Mbc)
+![Example image](https://i.imgur.com/q7sCe5l.png)
+
+Bundles, Textures, Sounds folders are created only for organizing
