@@ -12,8 +12,6 @@
 
 [FixedUpdate](https://github.com/justvova34/PhysBox/wiki/FixedUpdate)
 
-[LateUpdate](https://github.com/justvova34/PhysBox/wiki/FixedUpdate)
-
 [OnShutdown](https://github.com/justvova34/PhysBox/wiki/OnShutDown)
 
 ***
